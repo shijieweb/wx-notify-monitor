@@ -19,4 +19,4 @@
 
 ## 最近变化
 
-- 2026-09-06：从 C:\Users\67972\.qclaw\workspace-agent-8a436602\ 迁入 projects\，套壳骨架，remote 去 token，体检健康
+- 2026-09-06：从上层旧目录（.qclaw/workspace-agent-8a436602）迁入 projects\，套壳骨架，remote 去 token，体检健康
